@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="LinkCheck">
+  <rect width="512" height="512" rx="112" fill="#1d4ed8" />
+  <path
+    d="M256 96L128 150v108c0 88 54.4 166.4 128 194 73.6-27.6 128-106 128-194V150L256 96z"
+    fill="#ffffff"
+  />
+  <path
+    d="M210 264l34 34 68-74"
+    fill="none"
+    stroke="#1d4ed8"
+    stroke-width="34"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
